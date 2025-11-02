@@ -153,28 +153,6 @@ The notebook includes comprehensive visualization tools:
 - **Epochs**: 50
 - **Gradient Accumulation Steps**: 4
 
-## Project Structure
-
-```
-HICNN-Leukemia/
-├── HICNN-Leukemia.ipynb    # Main notebook with model and training
-├── best_model.pth           # Saved model weights
-├── README.md                # This file
-└── requirements.txt         # Python dependencies
-```
-
-## Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@misc{hicnn_leukemia,
-  title={Hybrid Involution CNN for Blood Cell Classification},
-  author={Your Name},
-  year={2025},
-  howpublished={\url{https://github.com/yourusername/HICNN-Leukemia}}
-}
-```
 
 ## License
 
@@ -183,11 +161,10 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Acknowledgments
 
 - Dataset provided by Paul Mooney on Kaggle
-- Involution layer implementation inspired by "Involution: Inverting the Inherence of Convolution for Visual Recognition" (Li et al., 2021)
 
 ## Contact
 
-For questions or collaboration opportunities, please open an issue or contact [your.email@example.com]
+For questions or collaboration opportunities, please open an issue or contact ahmadshaf22@gmail.com
 
 ## Future Work
 
